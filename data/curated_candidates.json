@@ -1,0 +1,107 @@
+[
+  {
+    "model": "facebook/mms-tts-eng",
+    "downloads": 111512,
+    "size_bytes": 290624143,
+    "tags": [
+      "pytorch",
+      "safetensors",
+      "license:cc-by-nc-4.0"
+    ]
+  },
+  {
+    "model": "facebook/mms-tts-hin",
+    "downloads": 22117,
+    "size_bytes": 290676859,
+    "tags": [
+      "pytorch",
+      "safetensors",
+      "license:cc-by-nc-4.0"
+    ]
+  },
+  {
+    "model": "microsoft/speecht5_tts",
+    "downloads": 58957,
+    "size_bytes": 585730606,
+    "tags": [
+      "pytorch",
+      "license:mit"
+    ]
+  },
+  {
+    "model": "rhasspy/piper-voices",
+    "downloads": 0,
+    "size_bytes": 11647158857,
+    "tags": [
+      "onnx",
+      "license:mit"
+    ]
+  },
+  {
+    "model": "hexgrad/Kokoro-82M",
+    "downloads": 11774539,
+    "size_bytes": 363323757,
+    "tags": [
+      "license:apache-2.0"
+    ]
+  },
+  {
+    "model": "kakao-enterprise/vits-ljs",
+    "downloads": 20307,
+    "size_bytes": 290840837,
+    "tags": [
+      "pytorch",
+      "safetensors",
+      "license:mit"
+    ]
+  },
+  {
+    "model": "espnet/kan-bayashi_ljspeech_vits",
+    "downloads": 28,
+    "size_bytes": 373627224,
+    "tags": [
+      "license:cc-by-4.0"
+    ]
+  },
+  {
+    "model": "suno/bark-small",
+    "downloads": 118085,
+    "size_bytes": 1688576945,
+    "tags": [
+      "pytorch",
+      "license:mit"
+    ]
+  },
+  {
+    "model": "suno/bark",
+    "downloads": 44783,
+    "size_bytes": 22203122295,
+    "tags": [
+      "pytorch",
+      "license:mit"
+    ]
+  },
+  {
+    "model": "coqui/XTTS-v2",
+    "downloads": 8838570,
+    "size_bytes": 2089347238,
+    "tags": [
+      "license:other"
+    ]
+  },
+  {
+    "model": "OuteAI/OuteTTS-0.2-500M",
+    "downloads": 464,
+    "size_bytes": 1016427154,
+    "tags": [
+      "safetensors",
+      "license:cc-by-nc-4.0"
+    ]
+  },
+  {
+    "model": "facebook/fastspeech2-en-ljspeech",
+    "downloads": 40,
+    "size_bytes": 550649466,
+    "tags": []
+  }
+]

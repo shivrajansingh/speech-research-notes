@@ -1,0 +1,68 @@
+[
+  {
+    "model": "k2-fsa/OmniVoice",
+    "downloads": 823490,
+    "size_bytes": 3267470260,
+    "gated": false
+  },
+  {
+    "model": "Audio8/Audio8-TTS-Preview-0.6b",
+    "downloads": 12211,
+    "size_bytes": 2565537700,
+    "gated": false
+  },
+  {
+    "model": "owensong/Inflect-Micro-v2",
+    "downloads": 2154,
+    "size_bytes": 67005055,
+    "gated": false
+  },
+  {
+    "model": "Aratako/Irodori-TTS-v4-Small",
+    "downloads": 0,
+    "size_bytes": 3079418917,
+    "gated": false
+  },
+  {
+    "model": "Audio8/Audio8-TTS-Preview-0.6B-ONNX-INT4",
+    "downloads": 179,
+    "size_bytes": 1015382260,
+    "gated": false
+  },
+  {
+    "model": "hexgrad/Kokoro-82M",
+    "downloads": 11774539,
+    "size_bytes": 363323757,
+    "gated": false
+  },
+  {
+    "model": "freyavoice/Freya-TTS",
+    "downloads": 2833,
+    "size_bytes": 732816865,
+    "gated": false
+  },
+  {
+    "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+    "downloads": 2195904,
+    "size_bytes": 4520218951,
+    "gated": false
+  },
+  {
+    "model": "nvidia/magpie_tts_multilingual_357m",
+    "downloads": 9078,
+    "size_bytes": 1918915312,
+    "gated": false
+  },
+  {
+    "model": "FunAudioLLM/Fun-CosyVoice3-0.5B-2512",
+    "downloads": 26438,
+    "size_bytes": 9747516745,
+    "gated": false
+  },
+  {
+    "model": "ResembleAI/chatterbox",
+    "downloads": 2368845,
+    "size_bytes": 13866212931,
+    "gated": false
+  }
+]
